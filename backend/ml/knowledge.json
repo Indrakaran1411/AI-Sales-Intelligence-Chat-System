@@ -1,0 +1,67 @@
+{
+  "total_records": 28,
+  "valid_records": 12,
+  "total_revenue": 7033300.0,
+  "avg_order_value": 586108.3333333334,
+  "max_order_value": 2000000.0,
+  "min_order_value": 0.0,
+  "date_range": {
+    "start": "2026-03-17T14:18:56.908Z",
+    "end": "2026-03-31T13:35:19.018Z"
+  },
+  "agents": {
+    "sum": {
+      "Mukilan": 3000000.0,
+      "Unknown": 4033300.0
+    },
+    "count": {
+      "Mukilan": 3,
+      "Unknown": 9
+    },
+    "mean": {
+      "Mukilan": 1000000.0,
+      "Unknown": 448144.44
+    }
+  },
+  "quality_dist": {
+    "other": 5,
+    "premium": 4,
+    "standard": 1,
+    "good": 1,
+    "cotton_blend": 1
+  },
+  "weave_dist": {
+    "plain": 7,
+    "twill": 4,
+    "fabric": 1
+  },
+  "status_dist": {
+    "Confirmed": 2,
+    "Processed": 26
+  },
+  "top_customers": {
+    "mukilan": 5033300.0,
+    "test": 2000000.0
+  },
+  "daily_trend": {
+    "17": 33300.0,
+    "20": 0.0,
+    "23": 0.0,
+    "24": 2000000.0,
+    "27": 1000000.0,
+    "31": 4000000.0
+  },
+  "trend_direction": "increasing",
+  "trend_slope": 268470.27027027035,
+  "high_value_orders": 6,
+  "confirmed_orders": 2,
+  "processed_orders": 10,
+  "avg_quantity": 3116.6666666666665,
+  "total_quantity": 37400.0,
+  "compositions": {
+    "cotton fabric": 5,
+    "100%kasturi cotton": 5,
+    "test": 1,
+    "52% viscose / 40% cotton / 8% linen": 1
+  }
+}
